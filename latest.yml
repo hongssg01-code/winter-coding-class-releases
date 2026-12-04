@@ -1,8 +1,8 @@
-version: 1.0.6
+version: 1.0.7
 files:
-  - url: WinterCodingClass-Setup-1.0.6.exe
-    sha512: tqPatfebRo6wHw3uVVsum4yPUr6fCWWiQ2PIrWsmPJQDA1daAKaB9WpnG/BDNV2y1i1uK9xzOk8G1nUlNJJSig==
-    size: 77810012
-path: WinterCodingClass-Setup-1.0.6.exe
-sha512: tqPatfebRo6wHw3uVVsum4yPUr6fCWWiQ2PIrWsmPJQDA1daAKaB9WpnG/BDNV2y1i1uK9xzOk8G1nUlNJJSig==
-releaseDate: '2026-12-04T02:11:01.229Z'
+  - url: WinterCodingClass-Setup-1.0.7.exe
+    sha512: NHToVxtlmenYVcF/lJ50Z4GL2FxGvRxSAGZcQaq+aF7SqkMroU2VfFCQ4Vb13a7jzz/Hf5rb+Id0i5zGpPfw4Q==
+    size: 77819457
+path: WinterCodingClass-Setup-1.0.7.exe
+sha512: NHToVxtlmenYVcF/lJ50Z4GL2FxGvRxSAGZcQaq+aF7SqkMroU2VfFCQ4Vb13a7jzz/Hf5rb+Id0i5zGpPfw4Q==
+releaseDate: '2026-12-04T02:21:53.787Z'
